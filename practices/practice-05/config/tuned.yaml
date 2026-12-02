@@ -1,0 +1,7 @@
+minimum_travel_distance: 0.30
+minimum_travel_heading: 0.25
+scan_buffer_size: 15
+correlation_search_space_resolution: 0.005
+correlation_search_space_smear_deviation: 0.04
+loop_search_maximum_distance: 1.0
+occupancy_threshold: 0.25
