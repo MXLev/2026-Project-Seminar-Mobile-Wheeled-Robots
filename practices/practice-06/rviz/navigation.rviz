@@ -1,0 +1,98 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Enabled: true
+  Global Options:
+    Fixed Frame: map
+    Background Color: 42; 44; 48
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: Map
+      Enabled: true
+      Alpha: 0.9
+      Draw Behind: true
+      Topic:
+        Value: /map
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/LaserScan
+      Name: LiDAR
+      Enabled: true
+      Color Transformer: FlatColor
+      Color: 220; 45; 30
+      Style: Flat Squares
+      Size (m): 0.022
+      Topic:
+        Value: /scan
+        Reliability Policy: Best Effort
+    - Class: rviz_default_plugins/Path
+      Name: NavFn
+      Enabled: true
+      Color: 15; 130; 90
+      Line Style: Billboards
+      Line Width: 0.035
+      Topic:
+        Value: /plan
+    - Class: rviz_default_plugins/Path
+      Name: DWB
+      Enabled: true
+      Color: 45; 70; 230
+      Line Style: Billboards
+      Line Width: 0.05
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0.05
+      Topic:
+        Value: /local_plan
+    - Class: rviz_default_plugins/PoseArray
+      Name: Goals
+      Enabled: true
+      Shape: Arrow (Flat)
+      Arrow Length: 0.16
+      Color: 172; 65; 203
+      Topic:
+        Value: /waypoints
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/Axes
+      Name: Robot
+      Enabled: true
+      Reference Frame: base_link
+      Length: 0.21
+      Radius: 0.02
+    - Class: rviz_default_plugins/Polygon
+      Name: Footprint
+      Enabled: true
+      Color: 10; 35; 75
+      Topic:
+        Value: /local_costmap/published_footprint
+    - Class: rviz_default_plugins/Pose
+      Name: Ground truth
+      Enabled: true
+      Shape: Arrow
+      Color: 242; 135; 12
+      Shaft Length: 0.1
+      Shaft Radius: 0.028
+      Head Length: 0.07
+      Head Radius: 0.045
+      Topic:
+        Value: /ground_truth
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/Measure
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Target Frame: map
+      Scale: 115
+      X: 0
+      Y: 0
+      Angle: 0
+Window Geometry:
+  Width: 1220
+  Height: 850
